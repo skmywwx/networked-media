@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="style.css" rel="stylesheet">
+        <script src="main.js" defer></script>
+    </head>
+{# Based on code from Class15 demo #}
+{# Nav bar #}
+<body>
+    {# Nav bar #}
+       <nav class="nav">
+            <ul>><a href="/">Homepage</a> </ul>
+            <ul>><a href="/countdown">Countdown</a></ul>
+            <ul>><a href="/greenhouse">Greenhouse</a></ul>
+        </nav>
+
+{# Creating caledar & To-do list #}
+{# Reference:https://www.youtube.com/watch?v=v-y3B91Fhiw#}
+<div class="gh">
+    {# calendar #}
+    <div>
+        <h1>Calendar</h1>
+        <div class="calb">
+            <header>
+                <h3></h3>
+                <nav>
+                    <button id="prev"></button>
+                    <button id="next"></button>
+                </nav>
+            </header>
+           <section>
+            <ul class="days">
+                <li>Sun</li>
+                <li>Mon</li>
+                <li>Tue</li>
+                <li>Wed</li>
+                <li>Thu</li>
+                <li>Fri</li>
+                <li>Sat</li>
+            </ul>
+            <ul class="dates"></ul>
+        </section>
+        </div>
+    </div>
+
+    {# Todo #}
+    <div>
+        <h1>Todo List</h1>
+        <div class="container">
+            <form class="todof">
+                <input type="text" id="todoi" placeholder="What's the plan today?">
+                <button class="square">+</button>
+            </form>
+            <div id="statusText"></div>
+            <ul id="todoList"></ul>
+        </div>
+    </div>
+
+</div>   
+</body>
+</html>

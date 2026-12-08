@@ -1,0 +1,306 @@
+/* Homepage images */
+/* .images{
+    display: block;
+    width: 100%;
+    height: auto; 
+} */
+
+
+/* styling for the nav bar */
+.nav{
+    background-color:rgb(228, 252, 190);
+    margin-bottom: 20px; 
+    display: flex; 
+    justify-content: center; 
+}
+
+/* Reference: https: //www.youtube.com/watch?v=v-y3B91Fhiw */
+/* Styling on the Greenhouse page */
+.gh {
+    padding: 0;
+    margin: 0; 
+    box-sizing: border-box; 
+    /* background-color: rgb(187, 158, 130);  */
+    background-color: rgba(100, 149, 113, 0.586);
+}
+
+.gh body{
+    padding: 2rem; 
+    height: 100vh; 
+}
+
+.gh h1{
+    text-align: center; 
+    margin-bottom: 2rem; 
+}
+
+.calb {
+    margin: auto; 
+    width: 500px; 
+    padding: 5px; 
+    background: rgb(236, 224, 212); 
+    box-shadow: 0 0 20px black; 
+}
+
+.calb header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.calb ul{
+    list-style: none; 
+    display: flex; 
+    flex-wrap:  wrap; 
+    text-align: center; 
+}
+
+.calb ul li{
+    width: calc(100% / 7); 
+    margin-top: 20px; 
+    position: relative; 
+    z-index: 2; 
+}
+
+/* Styling for buttons */
+#prev, #next{
+    width: 20px; 
+    height: 20px;
+    position: relative; 
+    border: none; 
+    background: transparent; 
+    cursor: pointer; 
+}
+
+#prev::before, #next::before{
+    content:'';
+    width: 50%;
+    height: 50%; 
+    position: absolute; 
+    top: 50%; 
+    left: 50%;
+    border-style: solid; 
+    border-width: 0.25em 0.25em 0 0; 
+    border-color: rgb(214, 210, 210); 
+}
+
+#next::before {
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+#prev::before {
+    transform: translate(-50%, -50%) rotate(-135deg);
+}
+
+/* when hovered onto the buttons */
+#prev:hover::before, #next:hover::before{
+    /* color of the buttons */
+    border-color: black; 
+}
+
+.days{
+    font-weight: 600; 
+}
+
+.dates li.today{
+    color: white; 
+}
+
+.dates li.today::before{
+    content:'';
+    width: 2rem; 
+    height: 2rem; 
+    position: absolute; 
+    top: 50%;
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    background: black; 
+    border-radius: 50%; 
+    z-index: -1; 
+}
+
+.dates li.inactive{
+    color: rgb(113, 125, 107); 
+}
+
+/* Todo list CSS*/
+
+.container{
+    padding: 10px; 
+    max-width: 400px; 
+    margin: auto; 
+}
+
+.container h1{
+    text-align: center; 
+    margin-bottom: 5px; 
+}
+
+.todof{
+    background: rgb(212, 207, 202);
+    padding: 16px; 
+    border-radius: 5px; 
+    box-shadow: 0 10px 10px rgba(217, 247, 182, 0.401); 
+    /* AI Coding tutor, flex only works when the parent container has a display of flex */
+    display: flex; 
+    overflow:hidden;  
+    margin-bottom: 10px; 
+}
+
+/* todo list input botton */
+.square {
+    height: 35px;
+    width: 35px;
+    background-color: green;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content:center; 
+    font-size: 20px; 
+    font-weight: 500; 
+}
+
+.todof input{
+    flex: 1; 
+    padding: 8px 10px; 
+    font-size: 18px; 
+    border: none; 
+    outline: none; 
+}
+
+#statusText{
+    padding: 8px; 
+    text-align: ceter; 
+}
+
+/* Reference: AI code tutoring from Cluade, Sonnet 5.5 */
+#todoList{
+    padding-left: 0; 
+    list-style: none; 
+}
+
+/* Todo items */
+.todo-item{
+    background: rgba(223, 252, 190, 0.644); 
+    font-size: 18px;
+    font-weight: 500; 
+    padding: 8px 10px; 
+    box-shadow: 0 10px 10px rgba(111, 112, 109, 0.401);
+    margin-top: 5px; 
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+}
+
+.todo-item span{
+    flex: 1； 
+}
+
+/* unsuccesful */
+/* .todo-item .remove-button{
+    height: 35px;
+    width: 35px;
+    position: relative; 
+    left: 60px; 
+    background-color: rgb(255, 104, 3);
+    cursor: pointer;  
+} */
+
+.todo-item .remove-button{
+    /* AI code tutor */
+    margin-left: auto; 
+    width: 24px; 
+    height: 24px; 
+    fill: none; 
+    cursor: brighter;
+    stroke: red; 
+    stroke-width: 2; 
+    stroke-linecap: round; 
+    stroke-linejoin: round;
+    display: none; 
+}
+
+.todo-item:hover .remove-button{
+    display: block; 
+}
+
+.todo-item.completed span {
+    text-decoration: line-through; 
+    color:rgb(100, 149, 113); 
+}
+
+.todo-item input[type="checkbox"]{
+    cursor: pointer; 
+    appearance: none; 
+    width: 24px; 
+    height: 24px; 
+    border: 2px solid black; 
+    border-radius: 50%; 
+    position: relative; 
+}
+
+.todo-item input[type="checkbox"]:checked{
+    border-color: rgb(100, 149, 113); 
+    background: rgb(100, 149, 113); 
+}
+
+.todo-item input[type="checkbox"]:checked::after{
+    content:''; 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+}
+
+/* Countdown timer */
+/* Reference: https: //www.youtube.com/watch?v=34kbdFLpff8 */
+.countdownb{
+    margin: 0; 
+    box-sizing: border-box; 
+}
+
+.hero{
+    height: 100vh; 
+    
+}
+
+/* .pond{
+    max-width: 100%; 
+    z-index: 1; 
+} */
+
+/* Homepage */
+/* Reference: AI code tutor, Claude, Sonnet 5.5 */
+.greenhouse{
+    display: flex;
+    width: 60%; 
+    max-width: 100%; 
+    justify-content: center; 
+    margin: auto; 
+    flex-direction: column; 
+    position: relative; 
+    z-index:2; 
+}
+
+.lake {
+    width: 90%;
+    max-width: 100%; 
+    display: flex;
+    margin: auto; 
+    justify-content: center; 
+    flex-direction: column;
+    position: absolute; 
+    top: 40px; 
+    left: 40px; 
+    z-index: 1; 
+}
+
+.homeb{
+    background-color: rgba(100, 149, 113, 0.586);
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    overflow: hidden; 
+}
+
