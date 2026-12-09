@@ -32,9 +32,9 @@ app.get('/greenhouse', (request, response)=>{
 
 // Always go LAST!!!
 // app.listen is now listening for requests ~ Eventlistener
-app.listen(8080,()=>{
+app.listen(3060,()=>{
   // to run the server:
   // 1. make sure location is in the correct folder
   // 2/ in terminal, use the starting command: node --watch server.js
-  console.log('http://localhost:8080')
+  console.log('http://localhost:3060')
 });
