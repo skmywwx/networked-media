@@ -29,10 +29,13 @@ app.get('/greenhouse', (request, response)=>{
   response.render('greenhouse.njk');
 });
 
+// from project3
+app.post('/greenhouse', (request, response)=>{
+});
 
 // Always go LAST!!!
 // app.listen is now listening for requests ~ Eventlistener
-app.listen(3060,()=>{
+app.listen(3060, '0.0.0.0', ()=>{
   // to run the server:
   // 1. make sure location is in the correct folder
   // 2/ in terminal, use the starting command: node --watch server.js
